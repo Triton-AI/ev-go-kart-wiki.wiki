@@ -18,8 +18,26 @@ The Horizon LiDAR by Livox is currently the main 3D perception sensor on both Tr
 | Angular Percision | 0.5&deg; |
 | Horizontal FOV | 81.7&deg; |
 | Vertical FOV | 25.1&deg; |
+| Typical Power | 12 W |
+| Startup Power | 30 W |
+| Power Supply | 10-15 V DC |
 
-# IOs
+# IO
 
+The LiDAR unit has a proprietary power/data connector.
+
+Each individual unit comes with an adapter box which accepts the aformentioned connector and interfaces with a proprietary power connector and an Ethernet port.
+
+The power connector that comes with the package has loose ends for custom power jacks.
+
+A minimum of CAT-5 ethernet cable is advised.
+
+# API
+
+Livox provides ROS/ROS2/SDK for the unit.
 
 # Good to Know
+
+The Horizon Lidar uses a peculiar scanning pattern different than the concept of "scan lines" called " non-repetitive horizontal scanning patterns", the details of which can be found on the product page. This scan pattern offers much higher scanning densities.
+
+Livox used to manufacture a LiDAR hub which could easily fuse the point clouds of multiple LiDARs and manage the power deliveries, but the product has been discontinued.
