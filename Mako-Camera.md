@@ -37,3 +37,7 @@ There are a total of 6 units on UoH's kart (4 on the front, 2 on the back), conf
 
 
 # Good to Know
+
+# Gallery
+![Front perception assembly](https://github.com/Triton-AI/ev-go-kart-wiki/blob/main/gallery/font_perception_assembly_on_desk.jpg)
+![Camera in the front perception assembly](https://github.com/Triton-AI/ev-go-kart-wiki/blob/main/gallery/front_cam_closeup.jpg)
