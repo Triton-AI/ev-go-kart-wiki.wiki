@@ -32,6 +32,12 @@ The power connector that comes with the package has loose ends for custom power 
 
 A minimum of CAT-5 ethernet cable is advised.
 
+# On the Kart
+
+There are a total of 6 units on UoH's kart (2 on the front, 4 on the back), configured to replicate the mounting height and position on the IAC car. The Mako cameras are mounted right next to them.
+
+ 
+
 # API
 
 Livox provides ROS/ROS2/SDK for the unit.
