@@ -1,0 +1,1 @@
+![Mako G-319B](https://cdn.alliedvision.com/fileadmin/content/images/cameras/Mako/banner/banner-Mako_900x300.png)
