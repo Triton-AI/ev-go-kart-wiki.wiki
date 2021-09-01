@@ -1,15 +1,15 @@
-![Mako G-319B](https://cdn.alliedvision.com/fileadmin/content/images/cameras/Mako/banner/banner-Mako_900x300.png)
+![Mako G-319C](https://cdn.alliedvision.com/fileadmin/content/images/cameras/Mako/banner/banner-Mako_900x300.png)
 
 |  | Specs |
 |---|---|
 | Manufacturer | Allied Vision |
-| Model | Mako G-319B |
+| Model | Mako G-319C |
 | Product | GigE Vision Camera |
 | Category | Sensor/Perception |
 | MSRP | None |
-| Product Page | [Mako G-319B](https://www.alliedvision.com/en/products/cameras/detail/Mako%20G/G-319.html) |
+| Product Page | [Mako G-319C](https://www.alliedvision.com/en/products/cameras/detail/Mako%20G/G-319.html) |
 
-The Mako G-319B by Allied Vision is currently the main image perception sensor on both Triton AI's go kart and the IAC race car.
+The Mako G-319C by Allied Vision is currently the main image perception sensor on both Triton AI's go kart and the IAC race car.
 
 
 |  | Technical Specs |
