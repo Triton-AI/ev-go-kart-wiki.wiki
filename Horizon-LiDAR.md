@@ -9,7 +9,7 @@
 | MSRP | $800 |
 | Product Page | [Livox Horizon](https://www.livoxtech.com/horizon?from=store-product-page) |
 
-The Horizon LiDAR by Livox is currently the main 3D perception sensor on both Triton AI's go kart and the IAC race car.
+The Horizon LiDAR by Livox is currently the main 3D perception sensor on both Triton AI's go kart ~~and the IAC race car~~([Luminar Lidars](https://www.luminartech.com/) are the official ones on the IAC racecar).
 
 As of 7 July 2021, IAC is switching from Luminar to Livox Horizon for its 3D perception solution. A plan has been made to reproduce the IAC perception setup on the go kart for easiler migration and data collection. 
 
